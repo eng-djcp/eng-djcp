@@ -7,13 +7,13 @@
 
 ## About
 
-Senior Linux Escalation Engineer at Microsoft Azure with 15+ years of experience supporting enterprise Linux workloads in cloud environments, specializing in Linux security, cloud reliability, black-box troubleshooting, root-cause analysis (RCA), and automation. My next step is to build on this expertise by pursuing engineering roles in:
+Senior Linux Escalation Engineer at Microsoft Azure with 15+ years of experience supporting enterprise Linux workloads in cloud environments, specializing in Linux security, cloud reliability, black-box troubleshooting, root-cause analysis (RCA), and automation. My next career step is to pursue engineering roles in:
 
 - Secure Linux Systems Development
 - AI Infrastructure Software Engineering
 - Secure AI/ML Systems Engineering
 
-During my time at Oracle, I investigated complex production failures by applying black-box troubleshooting and root-cause analysis (RCA), combining a methodical yet creative approach to problem isolation with tools such as `strace` for system call tracing and `crash` for post-mortem `vmcore` analysis, contributing to the identification and reporting of 36 bugs across Oracle Linux and Oracle VM.
+During my time at Oracle, I investigated complex production failures through a methodical yet creative approach to problem isolation, using tools such as `strace` for system call tracing and `crash` for post-mortem `vmcore` analysis, contributing to the identification and reporting of 36 bugs across Oracle Linux and Oracle VM.
 
 To stay current and complement my hands-on Linux experience with a developer’s perspective, I completed [Linux Kernel Internals and Development (LFD420)](https://training.linuxfoundation.org/training/linux-kernel-internals-and-development/), deepening my understanding of kernel architecture, algorithms, memory management, module development, and debugging, followed by [Security and the Linux Kernel (LFD441)](https://training.linuxfoundation.org/training/security-and-linux-kernel-lfd441/), where I explored how memory protection, Linux Security Modules (LSM), access control, and Secure Boot contribute to system hardening and secure kernel development.
 
